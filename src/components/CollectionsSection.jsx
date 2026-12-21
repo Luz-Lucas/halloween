@@ -34,11 +34,11 @@ export default function CollectionsSection() {
   ]
 
   const imageMap = [
-    '/content/45ab96a1a1c38ed3a6ee6c7eefbfb56e.jpg',
-    '/content/abe1acba308de37e97eefde079752cf6.jpg',
-    '/content/d9aecc4e420de0f0abfe110106e0e436.jpg',
-    '/content/dcacad36f90b12cfa63a1e0e5abdcc57.jpg',
-    '/content/e2b4b48a5747a65b75bb101b8fbb8201.jpg'
+    `${import.meta.env.BASE_URL}content/45ab96a1a1c38ed3a6ee6c7eefbfb56e.jpg`,
+    `${import.meta.env.BASE_URL}content/abe1acba308de37e97eefde079752cf6.jpg`,
+    `${import.meta.env.BASE_URL}content/d9aecc4e420de0f0abfe110106e0e436.jpg`,
+    `${import.meta.env.BASE_URL}content/dcacad36f90b12cfa63a1e0e5abdcc57.jpg`,
+    `${import.meta.env.BASE_URL}content/e2b4b48a5747a65b75bb101b8fbb8201.jpg`
   ]
 
   return (
@@ -95,7 +95,7 @@ export default function CollectionsSection() {
                   {/* Image preview */}
                   <div className="relative h-32 rounded-lg overflow-hidden mb-4 border-3 border-black">
                     <img 
-                      src={imageMap[idx] || '/content/0e52333a605206cc1b5c1e69a380c9bb.jpg'}
+                      src={imageMap[idx] || `${import.meta.env.BASE_URL}content/0e52333a605206cc1b5c1e69a380c9bb.jpg`}
                       alt={collection.title}
                       className="w-full h-full object-cover"
                     />

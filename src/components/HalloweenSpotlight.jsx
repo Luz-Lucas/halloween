@@ -40,10 +40,10 @@ export default function HalloweenSpotlight() {
   }
 
   const imageMap = [
-    '/content/0e52333a605206cc1b5c1e69a380c9bb.jpg',
-    '/content/304eb7fbedb113425d5db003a01bac0d.jpg',
-    '/content/310fcf0eea4d0698bdbad17157d3bad3.jpg',
-    '/content/45ab96a1a1c38ed3a6ee6c7eefbfb56e.jpg'
+    `${import.meta.env.BASE_URL}content/0e52333a605206cc1b5c1e69a380c9bb.jpg`,
+    `${import.meta.env.BASE_URL}content/304eb7fbedb113425d5db003a01bac0d.jpg`,
+    `${import.meta.env.BASE_URL}content/310fcf0eea4d0698bdbad17157d3bad3.jpg`,
+    `${import.meta.env.BASE_URL}content/45ab96a1a1c38ed3a6ee6c7eefbfb56e.jpg`
   ]
 
   return (
@@ -96,7 +96,7 @@ export default function HalloweenSpotlight() {
                 {/* Image area */}
                 <div className="relative h-40 sm:h-48 rounded-lg overflow-hidden mb-4 border-3 border-black">
                   <img 
-                    src={imageMap[idx] || '/content/0e52333a605206cc1b5c1e69a380c9bb.jpg'}
+                    src={imageMap[idx] || `${import.meta.env.BASE_URL}content/0e52333a605206cc1b5c1e69a380c9bb.jpg`}
                     alt={item.title}
                     className="w-full h-full object-cover"
                   />

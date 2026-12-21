@@ -47,7 +47,7 @@ export default function SecondaryHero() {
               {/* Background with actual image */}
               <div className="absolute inset-0 bg-black rounded-3xl overflow-hidden">
                 <img 
-                  src="/content/310fcf0eea4d0698bdbad17157d3bad3.jpg" 
+                  src={`${import.meta.env.BASE_URL}content/310fcf0eea4d0698bdbad17157d3bad3.jpg`} 
                   alt="Candlelit Horror"
                   className="w-full h-full object-cover"
                 />
