@@ -107,7 +107,7 @@ export default function HeroShowcase() {
               {/* Background with vivid colors and image */}
               <div className="absolute inset-0 bg-black rounded-3xl overflow-hidden">
                 <img 
-                  src="/content/0e52333a605206cc1b5c1e69a380c9bb.jpg" 
+                  src={`${import.meta.env.BASE_URL}content/0e52333a605206cc1b5c1e69a380c9bb.jpg`} 
                   alt="Featured Horror Content"
                   className="w-full h-full object-cover"
                 />
